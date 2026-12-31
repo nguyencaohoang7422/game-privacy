@@ -3,7 +3,7 @@ DEV = 'Hoang Nguyen SWE'
 GAMES = [('arrow-gem-burst', 'Arrow Gem Burst', 'com.hoangnguyenswe.arrowburst', 'your run, your best level and score, and your settings'),
          ('overtime-elevator', 'Overtime Elevator', 'com.hoangnguyenswe.overtimeelevator', 'your best shift and score, your settings and whether you have seen the tutorial'),
          ('ricochet-vault', 'Ricochet Vault', 'com.hoangnguyenswe.ricochetvault', 'your run, your records and your settings'),
-         ('gem-slice-fit', 'Gem Slice Fit', 'com.hoangnguyenswe.slicetofit', 'your solved puzzles, stars, daily streak and your settings')]
+         ('gem-slice-fit', 'Gem Slice Fit', 'com.hoangnguyenswe.gemslicefit', 'your solved puzzles, stars, daily streak and your settings')]
 STYLE = '<style>body{max-width:720px;margin:0 auto;padding:24px 18px 64px;font:16px/1.65 system-ui,sans-serif;color:#222;background:#fff}h1{font-size:1.6em;line-height:1.3}h2{font-size:1.15em;margin-top:1.8em}a{color:#1559c7}@media(prefers-color-scheme:dark){body{color:#e6e6ee;background:#14161f}a{color:#8ab4ff}}</style>'
 
 def page(title, body):
